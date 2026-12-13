@@ -1,6 +1,6 @@
 # MMW 攻略审核系统
 
-这是 MMW 攻略组攻略审核系统的 GitHub Actions 重构版。旧实现基于飞书 H5 应用，已归档到 [mmw-review-system-archive](https://github.com/mmw-devs/mmw-review-system-archive)。本仓库从零开始，不继承旧实现的代码、文档和部署配置。
+这是 MMW 攻略组攻略审核系统的 GitHub Actions 重构版。基于飞书 H5 应用的旧实现已归档到 [mmw-review-system-archive](https://github.com/mmw-devs/mmw-review-system-archive)。本仓库从零开始，不继承旧实现的代码、文档和部署配置。
 
 ## 项目目标
 
